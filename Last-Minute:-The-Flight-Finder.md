@@ -12,3 +12,6 @@ I am an opportunistic traveler and love to travel on a budget. I am flexible wit
 
 ### Notes
 This project can scale with resources and time. It could first be created for finding last minute flights between two domestic airports, then be expanded to include nearby airports. It could be expanded to all airports. It could be expanded to include in total cost the cost of travelling by car between airports. It could include a watch feature or a suggested trips feature. We could allow AI powered natural language search to enable more specific flight requirements.
+
+### Interest
+Note Your Interest Here :)
