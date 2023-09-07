@@ -22,3 +22,4 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
+ 1  | Last Minute: Flight Finder                        | 1
