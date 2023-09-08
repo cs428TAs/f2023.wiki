@@ -1,3 +1,7 @@
 # Description
 I want to make something like [Stats for Spotify](https://www.statsforspotify.com/) which is similar to Spotify wrapped. Spotify has a public [Web API](https://developer.spotify.com/documentation/web-api) that can be used to gather all the relevant stats.
+
 Wouldn't you like to know what song you listened to most last summer? Or what music got you through that breakup? What are your listening trends, visualized? It would be awesome to show how your top artists have made their place into your life with auto generated videos similar to [this Youtube Channel](https://www.youtube.com/@RankingCharts)
+
+### Interested
+Mark your interest here!
