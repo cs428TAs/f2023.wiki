@@ -3,3 +3,4 @@ This is a software application that combines user input and AI algorithms to pro
 Proposed By: Jacob Bowman
 
 If interested, please add your name to the list below:
+* Jacob Bowman
