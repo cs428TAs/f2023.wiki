@@ -25,5 +25,5 @@ After the deadline for proposals are in, students will put their names on lists 
  1  | [Last Minute: Flight Finder](https://github.com/cs428TAs/f2023/wiki/Last-Minute:-The-Flight-Finder)                        | 1
  2  | [Spotify Unwrapped](https://github.com/cs428TAs/f2023/wiki/Spotify-Unwrapped)| 1
  3  | [Road Complaint Centralized System](https://github.com/cs428TAs/f2023/wiki/Road-Complaint-Centralized-System) | 1
- 4  | [Personal Health and Fitness Assistant](https://github.com/cs428TAs/f2023/wiki/Personal-Health-and-Fitness-Assistant) | 1
+ 4  | [[Personal Health and Fitness Assistant]] | 1
  5  | [[Frasgird]]   | 2
