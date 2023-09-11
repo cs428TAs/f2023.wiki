@@ -4,4 +4,5 @@ I want to make something like [Stats for Spotify](https://www.statsforspotify.co
 Wouldn't you like to know what song you listened to most last summer? Or what music got you through that breakup? What are your listening trends, visualized? It would be awesome to show how your top artists have made their place into your life with auto generated videos similar to [this Youtube Channel](https://www.youtube.com/@RankingCharts)
 
 ### Interested
+Lucy Barton
 Mark your interest here!
