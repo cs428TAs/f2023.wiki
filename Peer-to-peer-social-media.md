@@ -7,5 +7,5 @@ So each person owns their own user data, including posts and username informatio
 
 We could either target a phone and have the service run in the background, or target desktops. I see it being more difficult on phones but more convenient, and a lot easier on desktop but not as mass appeal. We can create a basic framework of being able to connect to other user and add on discoverability, spam prevention, user validation, etc, if time allows.
 
-### Interest
+# Interest
 Drew Blackman
