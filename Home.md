@@ -27,3 +27,4 @@ After the deadline for proposals are in, students will put their names on lists 
  3  | [Road Complaint Centralized System](https://github.com/cs428TAs/f2023/wiki/Road-Complaint-Centralized-System) | 1
  4  | [[Personal Health and Fitness Assistant]] | 1
  5  | [[Frasgird]]   | 2
+ 6  | [Peer to Peer Social Media](https://github.com/cs428TAs/f2023/wiki/Peer-to-peer-social-media)  |  1
