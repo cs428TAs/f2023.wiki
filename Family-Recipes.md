@@ -5,3 +5,4 @@ Proposed by: Jacob Bowman
 If interested, please add your name to the list below:
 * Jacob Bowman 
 * Walter DeGering
+* Ben Cookson
