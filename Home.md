@@ -30,3 +30,4 @@ After the deadline for proposals are in, students will put their names on lists 
  6  | [Peer to Peer Social Media](https://github.com/cs428TAs/f2023/wiki/Peer-to-peer-social-media)  |  1
  7  | [[Family Recipes]] | 4
  8  | [[Quilting Aid]] | 1
+ 9  | [[Practice Golf Better]] | 1
