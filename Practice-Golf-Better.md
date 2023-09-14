@@ -8,9 +8,9 @@ You are a new or experienced golfer and you go to the driving range and you just
 * Option to play an imaginary course that runs through a real scenario having you aim and different pins. You then will tell the app if you were short, long, left, right, and by how much. 
 * Be directed to Youtube videos on how to correct your swing if its not going the way you want it to. 
 * Option to run a practice session: This will be researched on how golfers warm up and then will be implemented in the app. For example: start with 10 balls with the wedge to the 60yd pin. 
-## Scorecard
+### Scorecard
 * This would be for when playing an actual game, par is manually entered along with actual and added up in the end. 
-## Optional: Golf Get together
+### Optional: Golf Get together
 * This feature would be a way to find people in ones area to play with.
 * This could include a messaging system, recent scores, profile that includes name and golfing ability, etc. 
 
