@@ -29,6 +29,6 @@ After the deadline for proposals are in, students will put their names on lists 
  5  | [[Frasgird]]   | 2
  6  | [Peer to Peer Social Media](https://github.com/cs428TAs/f2023/wiki/Peer-to-peer-social-media)  |  1
  7  | [[Family Recipes]] | 5
- 8  | [[Quilting Aid]] | 1
+ 8  | [[Quilting Aid]] | 2
  9  | [[Practice Golf Better]] | 1
  10  | [[Parking App]] | 2
