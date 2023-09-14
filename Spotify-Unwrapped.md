@@ -9,3 +9,4 @@ Mark your interest here!
 * Drew Hartsfield
 * Ben Cookson
 * Noelle Nielson
+* Alex Qian
