@@ -1,5 +1,5 @@
 ### Intro
-# You are a new or experienced golfer and you go to the driving range and you just grab a random club and just start going at it. You may or not be able to hit the ball far but you then go and play the course and are hitting the ball into the woods, over/under shooting, and are just not having a great time. Lets change that with an app that can help you practice better at the range!
+You are a new or experienced golfer and you go to the driving range and you just grab a random club and just start going at it. You may or not be able to hit the ball far but you then go and play the course and are hitting the ball into the woods, over/under shooting, and are just not having a great time. Lets change that with an app that can help you practice better at the range!
 
 ### Features
 ## Range
