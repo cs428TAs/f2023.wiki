@@ -31,4 +31,4 @@ After the deadline for proposals are in, students will put their names on lists 
  7  | [[Family Recipes]] | 5
  8  | [[Quilting Aid]] | 1
  9  | [[Practice Golf Better]] | 1
- 10  | [[Parking App]] | 1
+ 10  | [[Parking App]] | 2
