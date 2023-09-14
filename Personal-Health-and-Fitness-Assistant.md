@@ -4,3 +4,4 @@ Proposed By: Jacob Bowman
 
 If interested, please add your name to the list below:
 * Jacob Bowman
+* Noelle Nielson
