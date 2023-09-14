@@ -14,7 +14,7 @@ You are a new or experienced golfer and you go to the driving range and you just
 * This feature would be a way to find people in ones area to play with.
 * This could include a messaging system, recent scores, profile that includes name and golfing ability, etc. 
 
-## There are a lot of possibilities for this app and I would love to hear other ideas if anyones interested!
+### There are a lot of possibilities for this app and I would love to hear other ideas if anyones interested!
 
 ## Interested? Add your name below:
 * Jordan Mack
