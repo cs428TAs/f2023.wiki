@@ -9,3 +9,4 @@ If interested, please add your name to the list below:
 * Walter DeGering
 * Ben Cookson
 * David Parrott
+* Jordan Mack
