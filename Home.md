@@ -32,3 +32,4 @@ After the deadline for proposals are in, students will put their names on lists 
  8  | [[Quilting Aid]] | 2
  9  | [[Practice Golf Better]] | 1
  10  | [[Parking App]] | 2
+ 11 | [[Strategy Game Simulator]] | 1
