@@ -11,4 +11,5 @@ The software would allow you to:
 I think that this project would be great for students to be able to use in their AI classes, and for other people interested in the field to try as well.
 
 Interested:
+
 JJ Stephens
