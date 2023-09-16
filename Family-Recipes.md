@@ -12,3 +12,4 @@ If interested, please add your name to the list below:
 * Jordan Mack
 * Noelle Nielson
 * Alex Qian
+* JJ Stephens
