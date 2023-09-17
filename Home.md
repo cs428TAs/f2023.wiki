@@ -32,5 +32,5 @@ After the deadline for proposals are in, students will put their names on lists 
  8  | [[Quilting Aid]] | 2
  9  | [[Practice Golf Better]] | 1
  10  | [[Parking App]] | 2
- 11 | [[Strategy Game Simulator]] | 1
+ 11 | [[Strategy Game Simulator]] | 2
  12 | [ConLang Developer App](https://github.com/cs428TAs/f2023/wiki/Create-your-own-Language-app) | 3
