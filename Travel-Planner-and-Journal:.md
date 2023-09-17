@@ -56,3 +56,7 @@ A robust travel planning experience!
 
 14. Monetization Options:
 -Consider monetization strategies, such as offering premium features (e.g., advanced travel analytics, ad-free experience), in-app advertising, or affiliate partnerships with travel-related services.
+
+Interested:
+Andres Matos
+Matthew Glaus
