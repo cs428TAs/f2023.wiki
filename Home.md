@@ -25,7 +25,7 @@ After the deadline for proposals are in, students will put their names on lists 
  1  | [Last Minute: Flight Finder](https://github.com/cs428TAs/f2023/wiki/Last-Minute:-The-Flight-Finder)                        | 1
  2  | [Spotify Unwrapped](https://github.com/cs428TAs/f2023/wiki/Spotify-Unwrapped)| 7
  3  | [[Road Complaint Centralized System]] | 1
- 4  | [[Personal Health and Fitness Assistant]] | 2
+ 4  | [[Personal Health and Fitness Assistant]] | 3
  5  | [[Frasgird]]   | 2
  6  | [Peer to Peer Social Media](https://github.com/cs428TAs/f2023/wiki/Peer-to-peer-social-media)  |  1
  7  | [[Family Recipes]] | 8
