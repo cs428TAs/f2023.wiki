@@ -10,6 +10,7 @@ If interested, please add your name to the list below:
 * Ben Cookson
 * David Parrott
 * Jordan Mack
+* Sean Last
 * Noelle Nielson
 * Alex Qian
 * JJ Stephens
