@@ -15,3 +15,4 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 * Todd Hoskisson
 * Marcos Espino
 * Benjamin Ricks
+* Sean Last
