@@ -4,3 +4,4 @@ A friend of mine is helping his brother start up a VR division of his company [D
 ### Interested
 Mark you interest here!
 * Ryan Lee
+* Jacob Frandsen
