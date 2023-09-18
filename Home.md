@@ -34,4 +34,5 @@ After the deadline for proposals are in, students will put their names on lists 
  10  | [[Parking App]] | 6
  11 | [[Strategy Game Simulator]] | 3
  12 | [ConLang Developer App](https://github.com/cs428TAs/f2023/wiki/Create-your-own-Language-app) | 3
-13 | [Travel Planner and Journal](https://github.com/cs428TAs/f2023/wiki/travel-planner-and-journal) | 3
+ 13 | [Travel Planner and Journal](https://github.com/cs428TAs/f2023/wiki/travel-planner-and-journal) | 3
+ 14 | [VR E‐Commerce Website] | 1
