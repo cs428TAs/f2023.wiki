@@ -15,3 +15,4 @@ I think that this project would be great for students to be able to use in their
 
 JJ Stephens
 Matthew Glaus
+Todd Hoskisson
