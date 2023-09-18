@@ -15,3 +15,4 @@ If interested, please add your name to the list below:
 * Alex Qian
 * JJ Stephens
 * Ethan Borsky
+* Nate Hanson
