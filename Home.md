@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
  1  | [Last Minute: Flight Finder](https://github.com/cs428TAs/f2023/wiki/Last-Minute:-The-Flight-Finder)                        | 1
- 2  | [Spotify Unwrapped](https://github.com/cs428TAs/f2023/wiki/Spotify-Unwrapped)| 7
+ 2  | [Spotify Unwrapped](https://github.com/cs428TAs/f2023/wiki/Spotify-Unwrapped)| 8
  3  | [[Road Complaint Centralized System]] | 2
  4  | [[Personal Health and Fitness Assistant]] | 3
  5  | [[Frasgird]]   | 2
