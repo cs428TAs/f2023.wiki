@@ -37,3 +37,6 @@ After the deadline for proposals are in, students will put their names on lists 
  13 | [Travel Planner and Journal](https://github.com/cs428TAs/f2023/wiki/travel-planner-and-journal) | 4
  14 | [[VR E‐Commerce Website]] | 2
  15 | [[Very Last Minute: 2‐player games online]] | 1
+
+## Funded Projects
+[[NCAA Fantasy Football]]
