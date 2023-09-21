@@ -18,16 +18,16 @@ After the deadline for proposals are in, students will put their names on lists 
 2. Please keep at least one example line at the bottom of the list.
 3. Enclose your wiki page name in double square brackets in the first column to link to that page.
 
-## Proposed Projects
+## Projects
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
  1  | [Spotify Unwrapped](https://github.com/cs428TAs/f2023/wiki/Spotify-Unwrapped)| 6
- 2  | [[Family Recipes]] | 10
- 3  | [[Parking App]] | 9
- 4 | [[Strategy Game Simulator]] | 7
+ 2  | [[Family Recipes]] | 7
+ 3  | [[Parking App]] | 6
+ 4 | [[Strategy Game Simulator]] | 4
  5 | [ConLang Developer App](https://github.com/cs428TAs/f2023/wiki/Create-your-own-Language-app) | 5
- 6 | [[Very Last Minute: 2‐player games online]] | 1
+ 6 | [[Very Last Minute: 2‐player games online]] | 5
 
 ## Funded Projects
 [[NCAA Fantasy Football]]
