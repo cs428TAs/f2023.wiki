@@ -8,13 +8,10 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 ### Buyer
 * People can open up a google map that would show markers in their area where sellers are advertising lots. A buyer can see ratings on the place/seller, a description, and picture of the space. 
 
-## Interested? Add your name below:
+## Team Members:
 * Jordan Mack
-* Drew Blackman
-* Yiqi Wang
-* Todd Hoskisson
-* Marcos Espino
 * Benjamin Ricks
-* Sean Last
-* Alex Qian
+* Jacob Drake
+* Jacob Frandsen
 * Samuel Bennion
+* Alex Kang
