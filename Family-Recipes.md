@@ -4,15 +4,11 @@ A shopping list feature could be added that would add the ingredients of a recip
 
 Proposed by: Jacob Bowman 
 
-If interested, please add your name to the list below:
+Official Family Recipes group:
 * Jacob Bowman 
-* Walter DeGering
-* Ben Cookson
-* David Parrott
-* Jordan Mack
-* Sean Last
-* Noelle Nielson
-* Alex Qian
-* JJ Stephens
 * Ethan Borsky
+* Ben Cookson
+* Hoan Do
 * Nate Hanson
+* Noelle Nielson
+* David Parrott
