@@ -22,21 +22,12 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
- 1  | [Last Minute: Flight Finder](https://github.com/cs428TAs/f2023/wiki/Last-Minute:-The-Flight-Finder)                        | 1
- 2  | [Spotify Unwrapped](https://github.com/cs428TAs/f2023/wiki/Spotify-Unwrapped)| 6
- 3  | [[Road Complaint Centralized System]] | 2
- 4  | [[Personal Health and Fitness Assistant]] | 2
- 5  | [[Frasgird]]   | 2
- 6  | [Peer to Peer Social Media](https://github.com/cs428TAs/f2023/wiki/Peer-to-peer-social-media)  |  1
- 7  | [[Family Recipes]] | 10
- 8  | [[Quilting Aid]] | 2
- 9  | [[Practice Golf Better]] | 1
- 10  | [[Parking App]] | 9
- 11 | [[Strategy Game Simulator]] | 7
- 12 | [ConLang Developer App](https://github.com/cs428TAs/f2023/wiki/Create-your-own-Language-app) | 5
- 13 | [Travel Planner and Journal](https://github.com/cs428TAs/f2023/wiki/travel-planner-and-journal) | 4
- 14 | [[VR E‐Commerce Website]] | 2
- 15 | [[Very Last Minute: 2‐player games online]] | 1
+ 1  | [Spotify Unwrapped](https://github.com/cs428TAs/f2023/wiki/Spotify-Unwrapped)| 6
+ 2  | [[Family Recipes]] | 10
+ 3  | [[Parking App]] | 9
+ 4 | [[Strategy Game Simulator]] | 7
+ 5 | [ConLang Developer App](https://github.com/cs428TAs/f2023/wiki/Create-your-own-Language-app) | 5
+ 6 | [[Very Last Minute: 2‐player games online]] | 1
 
 ## Funded Projects
 [[NCAA Fantasy Football]]
