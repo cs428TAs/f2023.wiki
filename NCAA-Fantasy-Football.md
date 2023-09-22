@@ -1,4 +1,4 @@
 # NCAA Fantasy Football
 
 Team Members:
-- Walter DeGering
+- Walter DeGering: QA
