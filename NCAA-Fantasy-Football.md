@@ -2,3 +2,4 @@
 
 Team Members:
 - Walter DeGering: QA
+- Marcos Espino
