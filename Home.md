@@ -31,3 +31,4 @@ After the deadline for proposals are in, students will put their names on lists 
 
 ## Funded Projects
 [[NCAA Fantasy Football]]
+[[2‐player online game]]
