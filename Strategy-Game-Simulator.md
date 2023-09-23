@@ -14,6 +14,7 @@ I think that this project would be great for students to be able to use in their
 ### Interested
 
 * JJ Stephens
+* Nick Taylor
 * Matthew Glaus
 * Todd Hoskisson
 * Sean Last
