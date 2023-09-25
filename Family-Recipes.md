@@ -13,6 +13,6 @@ A shopping list feature could be added that would add the ingredients of a recip
 * Noelle Nielson
 * David Parrott
 
-# Roles
+# Titles and Roles
 ### Project Manager: 
 ### Chief Architect: 
