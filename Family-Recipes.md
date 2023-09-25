@@ -4,10 +4,7 @@ This is an app that would allow families or a group of friends to share recipes 
 
 A shopping list feature could be added that would add the ingredients of a recipe to a shopping list so that it would be easy to find all the ingredients you would need. In addition to the shopping list feature, a meal planning feature could be added that would allow users to plan out their meals and coordinate their shopping trips effectively.
 
-Proposed by: Jacob Bowman 
-
-# Group
-Official Family Recipes group:
+# Team
 * Jacob Bowman 
 * Ethan Borsky
 * Ben Cookson
@@ -15,3 +12,7 @@ Official Family Recipes group:
 * Nate Hanson
 * Noelle Nielson
 * David Parrott
+
+# Roles
+## Project Manager: 
+## Chief Architect: 
