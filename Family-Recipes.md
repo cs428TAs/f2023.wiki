@@ -14,5 +14,5 @@ A shopping list feature could be added that would add the ingredients of a recip
 * David Parrott
 
 # Roles
-## Project Manager: 
-## Chief Architect: 
+### Project Manager: 
+### Chief Architect: 
