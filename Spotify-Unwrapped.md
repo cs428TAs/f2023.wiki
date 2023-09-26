@@ -12,13 +12,8 @@ Wouldn't you like to know what song you listened to most last summer? Or what mu
 * Dallin Vetter
 
 
-## Roles
-* Chief Architect - Max Smith
-* Project Manager - Jacob Richmond
-* Backend Development Lead - Drew Hartsfield
-* Frontend Development Lead - Lucy Barton
-* Backend Developer - Alex Qian
-* Frontend Developer - Dallin Vetter
+## Org Chart
+
 
 
 ### Interested (OLD)
