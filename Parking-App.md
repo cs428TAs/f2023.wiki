@@ -8,10 +8,10 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 ### Buyer
 * People can open up a google map that would show markers in their area where sellers are advertising lots. A buyer can see ratings on the place/seller, a description, and picture of the space. 
 
-## Team Members:
-* Jordan Mack
-* Benjamin Ricks
-* Jacob Drake
-* Jacob Frandsen
-* Samuel Bennion
-* Alex Kang
+## Team Members/Roles:
+* Jordan Mack - Project Manager
+* Benjamin Ricks - Back End Developer
+* Jacob Drake - Front End Developer
+* Jacob Frandsen - Front End Developer
+* Samuel Bennion - Chief Architect
+* Alex Kang - Back End Developer
