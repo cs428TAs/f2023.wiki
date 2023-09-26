@@ -12,9 +12,16 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 ![orgchart](https://drive.google.com/uc?export=view&id=1ljdu3H_m0QOfsQeykoepj83mGR-Tr-Wx) 
 
 ## Team Members/Roles:
-* Jordan Mack - Project Manager
-* Benjamin Ricks - Back End Developer
-* Jacob Drake - Front End Developer
-* Jacob Frandsen - Front End Developer
-* Samuel Bennion - Chief Architect
-* Alex Kang - Back End Developer
+1. Jordan Mack - Project Manager
+* Responsible to work with the Chief Architect to prioritize features and keep the project on schedule
+
+2. Samuel Bennion - Chief Architect
+
+3. Benjamin Ricks - Back End Developer
+
+4. Alex Kang - Back End Developer
+
+5. Jacob Drake - Front End Developer
+
+6. Jacob Frandsen - Front End Developer
+
