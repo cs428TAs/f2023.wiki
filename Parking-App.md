@@ -13,7 +13,7 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 
 ## Team Members/Roles:
 1. Jordan Mack - Project Manager
-* Responsible to work with the Chief Architect to prioritize features and keep the project on schedule
+  * Responsible to work with the Chief Architect to prioritize features and keep the project on schedule
 
 2. Samuel Bennion - Chief Architect
 
