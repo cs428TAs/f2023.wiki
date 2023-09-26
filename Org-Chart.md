@@ -1,4 +1,4 @@
-![orgchart](https://drive.google.com/file/d/1ljdu3H_m0QOfsQeykoepj83mGR-Tr-Wx/view?usp=drive_link)
+![orgchart](https://drive.google.com/uc?export=view&id=1ljdu3H_m0QOfsQeykoepj83mGR-Tr-Wx)
 
 ## Project Manager - Jordan Mack
 ## Chief Architect - Samuel Bennion
