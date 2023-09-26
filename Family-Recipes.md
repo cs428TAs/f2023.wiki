@@ -15,9 +15,15 @@ A shopping list feature could be added that would add the ingredients of a recip
 
 # Titles and Roles
 **Project Manager:** Jacob Bowman
+
 **Chief Architect:** Ethan Borsky 
+
 **Frontend Engineer:** 
+
 **Frontend Engineer:**  
+
 **Backend Engineer:** 
+
 **Backend Engineer:** 
+
 **Database Manager:** 
