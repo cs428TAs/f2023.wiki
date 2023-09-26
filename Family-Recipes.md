@@ -14,8 +14,10 @@ A shopping list feature could be added that would add the ingredients of a recip
 * David Parrott
 
 # Titles and Roles
-### Project Manager: Jacob Bowman
-### Chief Architect: Ethan Borsky 
+### Project Manager: 
+Jacob Bowman
+### Chief Architect: 
+Ethan Borsky 
 ### Frontend Engineer: 
 ### Frontend Engineer:  
 ### Backend Engineer: 
