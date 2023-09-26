@@ -12,6 +12,10 @@ Wouldn't you like to know what song you listened to most last summer? Or what mu
 * Dallin Vetter
 
 
+## Roles
+* Chief Architect - Max Smith
+* Project Manager - Jacob Richmond
+* 
 
 
 ### Interested (OLD)
