@@ -18,12 +18,12 @@ A shopping list feature could be added that would add the ingredients of a recip
 
 **Chief Architect:** Ethan Borsky 
 
-**Frontend Engineer:** 
+**Frontend Engineer:** Nate Hanson
 
-**Frontend Engineer:**  
+**Frontend Engineer:** Ben Cookson
 
-**Backend Engineer:** 
+**Backend Engineer:** Noelle Neilson
 
-**Backend Engineer:** 
+**Backend Engineer:** David Parrott
 
-**Database Manager:** 
+**Backend Engineer:** Hoan Do
