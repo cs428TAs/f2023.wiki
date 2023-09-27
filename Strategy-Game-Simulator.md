@@ -16,14 +16,3 @@ I think that this project would be great for students to be able to use in their
 * Todd Hoskisson
 * Davis Forester
 * JJ Stephens
-
-### Interested
-
-* JJ Stephens
-* Nick Taylor
-* Matthew Glaus
-* Todd Hoskisson
-* Sean Last
-* Noelle Nielson
-* Cole Draper
-* Davis Forster
