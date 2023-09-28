@@ -47,3 +47,4 @@ A shopping list feature could be added that would add the ingredients of a recip
 * Responsible for creating a reliable way to store and access data
 
 # Weekly Status Reports
+[Weekly Status Report Google Sheet](https://docs.google.com/spreadsheets/d/1fLLJjvVCXAfgEbFGj_um05cQL7R6PFPc2iyUedmEeXY/edit?usp=sharing)
