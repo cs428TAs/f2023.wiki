@@ -4,6 +4,10 @@ This is an app that would allow families or a group of friends to share recipes 
 
 A shopping list feature could be added that would add the ingredients of a recipe to a shopping list so that it would be easy to find all the ingredients you would need. In addition to the shopping list feature, a meal planning feature could be added that would allow users to plan out their meals and coordinate their shopping trips effectively.
 
+# GitHub
+
+# Organization Chart
+
 # Team: Titles and Roles
 **Project Manager:** Jacob Bowman
 * Manage communication between entire team
@@ -41,3 +45,5 @@ A shopping list feature could be added that would add the ingredients of a recip
 * Responsible for the design and implementation of the backend and database 
 * Communicates with the Frontend Engineers to ensure the correct data is accessed 
 * Responsible for creating a reliable way to store and access data
+
+# Weekly Status Reports
