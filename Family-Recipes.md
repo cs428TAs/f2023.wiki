@@ -15,15 +15,38 @@ A shopping list feature could be added that would add the ingredients of a recip
 
 # Titles and Roles
 **Project Manager:** Jacob Bowman
+* Manage communication between entire team
+* Work with Chief Architect to keep the project on schedule 
+* Keep everyone up to date with weekly meetings
+* Ensure that the weekly status report gets filled out and submitted 
 
 **Chief Architect:** Ethan Borsky 
+* Responsible for creating a coherent design across all features
+* Communicates with every part of the team
+* Helps with each part of the team
 
 **Frontend Engineer:** Nate Hanson
+* Responsible for the design and implementation of web application 
+* Communicates with the Backend Engineers to ensure the correct data is displayed
+* Responsible for creating a smooth user experience 
 
 **Frontend Engineer:** Ben Cookson
+* Responsible for the design and implementation of web application 
+* Communicates with the Backend Engineers to ensure the correct data is displayed
+* Responsible for creating a smooth user experience 
+
 
 **Backend Engineer:** Noelle Neilson
+* Responsible for the design and implementation of the backend and database 
+* Communicates with the Frontend Engineers to ensure the correct data is accessed 
+* Responsible for creating a reliable way to store and access data
 
 **Backend Engineer:** David Parrott
+* Responsible for the design and implementation of the backend and database 
+* Communicates with the Frontend Engineers to ensure the correct data is accessed 
+* Responsible for creating a reliable way to store and access data
 
 **Backend Engineer:** Hoan Do
+* Responsible for the design and implementation of the backend and database 
+* Communicates with the Frontend Engineers to ensure the correct data is accessed 
+* Responsible for creating a reliable way to store and access data
