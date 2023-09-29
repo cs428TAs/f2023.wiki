@@ -3,7 +3,7 @@
 NCAA Fantasy Football App
 
 ## Team Members
-- Walter DeGering: QA
+- Walter DeGering: System Architech
 - Marcos Espino: Backend Engineer
 - Taylor LeSueur: Product/Project Manager
 - Andres Matos: Frontend Engineer
