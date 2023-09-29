@@ -1,4 +1,6 @@
 # NCAA Fantasy Football
+## Description:
+NCAA Fantasy Football App
 
 ## Team Members:
 - Walter DeGering: QA
@@ -12,3 +14,4 @@
 
 ## Status Reports
 
+https://docs.google.com/spreadsheets/d/1fpxzBNL3J5AEuy7MyxD5PjVpC36JXvpwF1KwVKezM-A/edit#gid=1049980227
