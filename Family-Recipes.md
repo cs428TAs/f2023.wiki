@@ -7,6 +7,7 @@ A shopping list feature could be added that would add the ingredients of a recip
 # GitHub
 
 # Figma
+[Figma Project Link](https://www.figma.com/files/team/1289440450279963784)
 
 # Organization Chart
 [Org Chart (Google Drawing)](https://docs.google.com/drawings/d/17J0fY9hjQ98Ct6i8vBcpWYl3ZdDWP_7JFIAbEmi8Pj4/edit?usp=sharing)
