@@ -7,6 +7,7 @@ A shopping list feature could be added that would add the ingredients of a recip
 # GitHub
 
 # Organization Chart
+[Org Chart (Google Drawing)](https://docs.google.com/drawings/d/17J0fY9hjQ98Ct6i8vBcpWYl3ZdDWP_7JFIAbEmi8Pj4/edit?usp=sharing)
 
 # Team: Titles and Roles
 **Project Manager:** Jacob Bowman
@@ -30,7 +31,6 @@ A shopping list feature could be added that would add the ingredients of a recip
 * Communicates with the Backend Engineers to ensure the correct data is displayed
 * Responsible for creating a smooth user experience 
 
-
 **Backend Engineer:** Noelle Neilson
 * Responsible for the design and implementation of the backend and database 
 * Communicates with the Frontend Engineers to ensure the correct data is accessed 
@@ -47,4 +47,4 @@ A shopping list feature could be added that would add the ingredients of a recip
 * Responsible for creating a reliable way to store and access data
 
 # Weekly Status Reports
-[Weekly Status Report Google Sheet](https://docs.google.com/spreadsheets/d/1fLLJjvVCXAfgEbFGj_um05cQL7R6PFPc2iyUedmEeXY/edit?usp=sharing)
+[Weekly Status Report (Google Sheet)](https://docs.google.com/spreadsheets/d/1fLLJjvVCXAfgEbFGj_um05cQL7R6PFPc2iyUedmEeXY/edit?usp=sharing)
