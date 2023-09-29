@@ -1,8 +1,8 @@
 # NCAA Fantasy Football
-## Description:
+## Description
 NCAA Fantasy Football App
 
-## Team Members:
+## Team Members
 - Walter DeGering: QA
 - Marcos Espino: Backend Engineer
 - Taylor LeSueur: Product/Project Manager
