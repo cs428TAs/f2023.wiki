@@ -13,5 +13,4 @@ NCAA Fantasy Football App
 ![image](https://github.com/cs428TAs/f2023/assets/77336644/046c890f-dd2a-4c91-aeba-d1ed76b789b3)
 
 ## Status Reports
-
-https://docs.google.com/spreadsheets/d/1fpxzBNL3J5AEuy7MyxD5PjVpC36JXvpwF1KwVKezM-A/edit#gid=1049980227
+* 01 https://docs.google.com/spreadsheets/d/1fpxzBNL3J5AEuy7MyxD5PjVpC36JXvpwF1KwVKezM-A/edit#gid=1049980227
