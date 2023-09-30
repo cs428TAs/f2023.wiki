@@ -16,3 +16,6 @@ Matthew Kennedy - Database Manager
 Cole Draper - Architect
 
 Michael  Wood - Linguistic Researcher
+
+
+[conlang_org.drawio.pdf](https://github.com/cs428TAs/f2023/files/12774174/conlang_org.drawio.pdf)
