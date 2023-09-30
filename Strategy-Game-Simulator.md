@@ -19,3 +19,5 @@ I think that this project would be great for students to be able to use in their
 
 ### Organization
 * Project Manager: Nick Taylor
+![Blank diagram](https://github.com/cs428TAs/f2023/assets/90001391/4812273e-3a42-4698-9127-1f436f9b3049)
+
