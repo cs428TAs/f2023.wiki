@@ -11,6 +11,9 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 ## Org Chart
 ![orgchart](https://drive.google.com/uc?export=view&id=1ljdu3H_m0QOfsQeykoepj83mGR-Tr-Wx) 
 
+## Status Reports
+[Click Here to View](https://docs.google.com/spreadsheets/d/1cU4ozluxz7g_kvdYwzUNMxc3rTR_n2lB/edit?usp=sharing&ouid=106266156591557567619&rtpof=true&sd=true)
+
 ## Team Members/Roles:
 Jordan Mack - Project Manager
 
