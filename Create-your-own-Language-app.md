@@ -5,7 +5,6 @@ The app would ideally help condense the creation of your "Constructed Language" 
 We envision this program to be an Android application. Upon opening, it will ask if you want to open a previous language project or create a new one. If a new one is to be created, the application will first prompt the user for a certain number of vocabulary words in certain categories, ideally 50 total. These categories will be various classes of nouns, pronouns, verbs, and prepositions. After the creation of a basic vocabulary, the app will then prompt the user to establish a basic grammatical word order with the vocabulary created, creating sentences that correspond to sample English sentences in the system. With this completed, the user has created the makings of a language which can be further developed by adding vocabulary and creating more complex grammar rules, depending on how far they want to develop their language. In app features can allow the user to compare certain grammatical concepts with real-world language examples, giving them a basis while also allowing them to create something new. 
 
 ## Roles
-Mark Interest here:
 
 Sean Last - Leader
 
