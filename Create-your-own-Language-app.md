@@ -19,7 +19,7 @@ Michael  Wood - Linguistic Researcher
 
 [conlang_org.drawio.pdf](https://github.com/cs428TAs/f2023/files/12774174/conlang_org.drawio.pdf)
 
-##Weekly Reports 
+### Weekly Reports 
 9/30/23 
 [CS428-weekly-status-report.xlsx](https://github.com/cs428TAs/f2023/files/12775891/CS428-weekly-status-report.xlsx)
 
