@@ -12,9 +12,6 @@ A Straightforward web-application where one player can create a lobby and receiv
 ### Back-end:
 - go
 
-### Database:
-- sqlite
-
 # Collaborators
 - Ian Jackson
 - Drew Blackman
