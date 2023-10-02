@@ -28,6 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
  4 | [[Strategy Game Simulator]] | 4
  5 | [ConLang Developer App](https://github.com/cs428TAs/f2023/wiki/Create-your-own-Language-app) | 5
  6 | [[2‐player online game]] | 5
+ 7 | [NCAA Fantasy Football] | 5
 
 ## Funded Projects
 - [[NCAA Fantasy Football]]
