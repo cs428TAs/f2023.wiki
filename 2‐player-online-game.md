@@ -4,10 +4,6 @@ A Straightforward web-application where one player can create a lobby and receiv
 # Github link
 [2 Player Game](https://github.com/eagledb14/cs428-2p-game)
 
-# Roles:
-Project Manager: Drew Blackman
-Project Architect: Ryan Lee
-
 # Stack
 ### Front-end:
 - vue-js
