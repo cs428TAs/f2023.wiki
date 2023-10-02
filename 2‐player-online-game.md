@@ -26,14 +26,11 @@ Project Architect: Ryan Lee
 - Ryan Lee
 - Yiqi Wang
 
-# Role Separation
-### Front-end
-- Ryan Lee
-- Yiqi Wang
+# Org Chart
+[chart link](https://github.com/eagledb14/cs428-2p-game/blob/main/2PG-ORG-CHART.pdf)
 
-### Back-end
-- Drew Blackman
-- Cal Hargis
+# Status Reports
+- [9-30-2023](https://github.com/eagledb14/cs428-2p-game/blob/main/Status%20Reports/09-30-2023%20Status%20Report.xlsx)
 
 # Previous Description
 
