@@ -23,7 +23,7 @@ A Straightforward web-application where one player can create a lobby and receiv
 [chart link](https://github.com/eagledb14/cs428-2p-game/blob/main/2PG-ORG-CHART.pdf)
 
 # Status Reports
-- [9-30-2023](https://github.com/eagledb14/cs428-2p-game/blob/main/Status%20Reports/09-30-2023%20Status%20Report.xlsx)
+- [9-30-2023](https://github.com/eagledb14/cs428-2p-game/raw/main/Status%20Reports/09-30-2023%20Status%20Report.xlsx)
 
 # Previous Description
 
