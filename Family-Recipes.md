@@ -13,11 +13,10 @@ Figma   | [Figma Project Link](https://www.figma.com/files/team/1289440450279963
 Trell   | [Trello Board](https://trello.com/b/NtJvOFf6/family-recipes)
 
 # Project Deliverables 
-
+Name | Link
+-----|-----
 Status Reports | [Weekly Status Report (Google Sheet)](https://docs.google.com/spreadsheets/d/1fLLJjvVCXAfgEbFGj_um05cQL7R6PFPc2iyUedmEeXY/edit?usp=sharing)
-----------|--------
 Org Chart | [Org Chart (Google Drawing)](https://docs.google.com/drawings/d/17J0fY9hjQ98Ct6i8vBcpWYl3ZdDWP_7JFIAbEmi8Pj4/edit?usp=sharing)
-----------|--------
 Requirements | [Project Requirements (Google Doc)](https://docs.google.com/document/d/1f7qWtbqtckwV7H3D4E6kiP8TvWPtVOPc4lc80x3pmsE/edit?usp=sharing)
 
 # Team: Titles and Roles
