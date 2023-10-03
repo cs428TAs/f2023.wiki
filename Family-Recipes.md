@@ -5,12 +5,11 @@ This is an app that would allow families or a group of friends to share recipes 
 A shopping list feature could be added that would add the ingredients of a recipe to a shopping list so that it would be easy to find all the ingredients you would need. In addition to the shopping list feature, a meal planning feature could be added that would allow users to plan out their meals and coordinate their shopping trips effectively.
 
 # Project Links
-
-GitHub  | [GitHub Project Repo Link](https://github.com/marshnoe000/family-recipes)
---------|--------
-Figma   | [Figma Project Link](https://www.figma.com/files/team/1289440450279963784)
---------|--------
-Trell   | [Trello Board](https://trello.com/b/NtJvOFf6/family-recipes)
+Name | Link
+-----|-----
+GitHub | [GitHub Project Repo Link](https://github.com/marshnoe000/family-recipes)
+Figma | [Figma Project Link](https://www.figma.com/files/team/1289440450279963784)
+Trell | [Trello Board](https://trello.com/b/NtJvOFf6/family-recipes)
 
 # Project Deliverables 
 Name | Link
