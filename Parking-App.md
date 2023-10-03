@@ -14,7 +14,7 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 ## Status Reports
 [Status Report 1](https://docs.google.com/spreadsheets/d/1cU4ozluxz7g_kvdYwzUNMxc3rTR_n2lB/edit?usp=sharing&ouid=106266156591557567619&rtpof=true&sd=true)
 
-[Status Report 2](https://docs.google.com/spreadsheets/d/1cU4ozluxz7g_kvdYwzUNMxc3rTR_n2lB/edit?usp=sharing&ouid=106266156591557567619&rtpof=true&sd=true)
+[Status Report 2](https://docs.google.com/spreadsheets/d/1cU4ozluxz7g_kvdYwzUNMxc3rTR_n2lB/edit#gid=1919967038usp=sharing&ouid=106266156591557567619&rtpof=true&sd=true)
 
 ## Product Requirements Document
 [Click here](https://docs.google.com/document/d/1rPtG0TqD94frzDwYAAdoZx35wsUTBYrPdXqPRtAuvP8/edit?usp=sharing)
