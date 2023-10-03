@@ -9,7 +9,7 @@ Name | Link
 -----|-----
 GitHub | [GitHub Project Repo Link](https://github.com/marshnoe000/family-recipes)
 Figma | [Figma Project Link](https://www.figma.com/files/team/1289440450279963784)
-Trell | [Trello Board](https://trello.com/b/NtJvOFf6/family-recipes)
+Trello | [Trello Board](https://trello.com/b/NtJvOFf6/family-recipes)
 
 # Project Deliverables 
 Name | Link
