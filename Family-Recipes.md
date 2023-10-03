@@ -13,6 +13,9 @@ A shopping list feature could be added that would add the ingredients of a recip
 # Trello
 [Trello Board](https://trello.com/b/NtJvOFf6/family-recipes)
 
+# Project Requirements
+[Requirements (Google Doc)](https://docs.google.com/document/d/1f7qWtbqtckwV7H3D4E6kiP8TvWPtVOPc4lc80x3pmsE/edit?usp=sharing)
+
 # Organization Chart
 [Org Chart (Google Drawing)](https://docs.google.com/drawings/d/17J0fY9hjQ98Ct6i8vBcpWYl3ZdDWP_7JFIAbEmi8Pj4/edit?usp=sharing)
 
