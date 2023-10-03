@@ -6,24 +6,19 @@ A shopping list feature could be added that would add the ingredients of a recip
 
 # Project Links
 
-GitHub | [GitHub Project Repo Link](https://github.com/marshnoe000/family-recipes)
--------|--------
-Figma  | [Figma Project Link](https://www.figma.com/files/team/1289440450279963784)
+GitHub  | [GitHub Project Repo Link](https://github.com/marshnoe000/family-recipes)
+--------|--------
+Figma   | [Figma Project Link](https://www.figma.com/files/team/1289440450279963784)
+--------|--------
+Trell   | [Trello Board](https://trello.com/b/NtJvOFf6/family-recipes)
 
-# GitHub
-[GitHub Project Repo Link](https://github.com/marshnoe000/family-recipes)
+# Project Deliverables 
 
-# Figma
-[Figma Project Link](https://www.figma.com/files/team/1289440450279963784)
-
-# Trello
-[Trello Board](https://trello.com/b/NtJvOFf6/family-recipes)
-
-# Project Requirements
-[Requirements (Google Doc)](https://docs.google.com/document/d/1f7qWtbqtckwV7H3D4E6kiP8TvWPtVOPc4lc80x3pmsE/edit?usp=sharing)
-
-# Organization Chart
-[Org Chart (Google Drawing)](https://docs.google.com/drawings/d/17J0fY9hjQ98Ct6i8vBcpWYl3ZdDWP_7JFIAbEmi8Pj4/edit?usp=sharing)
+Status Reports | [Weekly Status Report (Google Sheet)](https://docs.google.com/spreadsheets/d/1fLLJjvVCXAfgEbFGj_um05cQL7R6PFPc2iyUedmEeXY/edit?usp=sharing)
+----------|--------
+Org Chart | [Org Chart (Google Drawing)](https://docs.google.com/drawings/d/17J0fY9hjQ98Ct6i8vBcpWYl3ZdDWP_7JFIAbEmi8Pj4/edit?usp=sharing)
+----------|--------
+Requirements | [Project Requirements (Google Doc)](https://docs.google.com/document/d/1f7qWtbqtckwV7H3D4E6kiP8TvWPtVOPc4lc80x3pmsE/edit?usp=sharing)
 
 # Team: Titles and Roles
 **Project Manager:** Jacob Bowman
@@ -61,6 +56,3 @@ Figma  | [Figma Project Link](https://www.figma.com/files/team/12894404502799637
 * Responsible for the design and implementation of the backend and database 
 * Communicates with the Frontend Engineers to ensure the correct data is accessed 
 * Responsible for creating a reliable way to store and access data
-
-# Weekly Status Reports
-[Weekly Status Report (Google Sheet)](https://docs.google.com/spreadsheets/d/1fLLJjvVCXAfgEbFGj_um05cQL7R6PFPc2iyUedmEeXY/edit?usp=sharing)
