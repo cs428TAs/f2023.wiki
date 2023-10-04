@@ -20,7 +20,7 @@ NCAA Fantasy Football App
 | 3   | 10/14 | https://docs.google.com/spreadsheets/d/1X6t2WAVbNkVJJS53R0neubXbMy4hKHZcfMj9QwNb_AA/edit?usp=sharing |
 | 4   | 10/21 | https://docs.google.com/spreadsheets/d/1BjjLRv8hfNQ71pPON8XKVv3NfPzQj2qmqh-c__HxcTA/edit?usp=sharing |
 | 5   | 10/28 | https://docs.google.com/spreadsheets/d/16YZtfsePJRb1YC_c7TjdYu_w3urD8QH_sG7xcik5qV4/edit?usp=sharing |
-| 6   | 11/4  | addme |
-| 7   | 11/11 | addme |
-| 8   | 11/18 | addme |
-| 9   | 11/25 | addme |
+| 6   | 11/4  | https://docs.google.com/spreadsheets/d/1qXDYO-q35rKWX3-F0zvOW_-jDyNh-xt3CcbgQ3-VxTU/edit?usp=sharing |
+| 7   | 11/11 | https://docs.google.com/spreadsheets/d/1zGIYIoEGEnMotqJK3HquI7dx2AolKxwYR2fB2_3xEyE/edit?usp=sharing |
+| 8   | 11/18 | https://docs.google.com/spreadsheets/d/1X-zbpguqU94SBNC13YQQsozieeK667LPAVH6OoVvang/edit?usp=sharing |
+| 9   | 11/25 | https://docs.google.com/spreadsheets/d/1rmNIyCxsHxqXJRQyCvbLvitY4J9gjjUkQRhgofcgNlo/edit?usp=sharing |
