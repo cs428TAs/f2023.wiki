@@ -19,8 +19,7 @@ A Straightforward web-application where one player can create a lobby and receiv
 - Ryan Lee
 - Yiqi Wang
 
-# Project Requirements
-[https://github.com/eagledb14/cs428-2p-game/blob/main/Product%20Requirements.pdf]
+# [Project Requirements](https://github.com/eagledb14/cs428-2p-game/blob/main/Product%20Requirements.pdf)
 
 # Org Chart
 [chart link](https://github.com/eagledb14/cs428-2p-game/blob/main/2PG-ORG-CHART.pdf)
