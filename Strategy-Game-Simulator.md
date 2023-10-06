@@ -24,3 +24,9 @@ I think that this project would be great for students to be able to use in their
 ### Status Reports
 
 [ProjectReport1 (1).xlsx](https://github.com/cs428TAs/f2023/files/12775955/ProjectReport1.1.xlsx)
+
+### Requirements
+
+[Requirement Docs.pdf](https://github.com/cs428TAs/f2023/files/12825898/Requirement.Docs.pdf)
+
+
