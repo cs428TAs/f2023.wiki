@@ -28,12 +28,12 @@ NCAA Fantasy Football App
 
 ## Requirments
 
-### Platform
+### Platform: Demo 1 
 - Ability to create an account
 - Login
 - Logout
 
-### League Creation
+### League Creation: Demo 2
 - The app should provide an option to create a new college fantasy football league.
 - The user should be able to specify the league name.
 - The user should be able to specify the draft date and number of teams.
@@ -41,7 +41,7 @@ NCAA Fantasy Football App
 - The app should generate a unique league ID for each created league.
 - Once the league is created, the user should be able to invite friends to join using email addresses or a code.
 
-### Snake Style Draft
+### Snake Style Draft: Demo 3
 - The app should support a snake-style draft.
 - Users should be able to join the draft room at the specified draft date and time.
 - The draft order can be randomized or set by the league manager before the draft begins.
