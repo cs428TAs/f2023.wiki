@@ -23,6 +23,8 @@ Wouldn't you like to know what song you listened to most last summer? Or what mu
 [09-30.xlsx](https://github.com/cs428TAs/f2023/files/12775934/09-30.xlsx)
 
 ## Project Requirements
+[Requirements Doc.docx](https://github.com/cs428TAs/f2023/files/12838594/Requirements.Doc.docx)
+
 ### 10/30: Prototype Demo
 * Login screen to get spotify user key
 * Top Artists Page - Short Term Time Range
