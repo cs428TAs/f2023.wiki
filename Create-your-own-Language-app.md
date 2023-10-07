@@ -22,5 +22,7 @@ Michael  Wood - Linguistic Researcher
 ### Weekly Reports 
 9/30/23 
 [CS428-weekly-status-report.xlsx](https://github.com/cs428TAs/f2023/files/12775891/CS428-weekly-status-report.xlsx)
+10/7/23
+[CS428-weekly-status-report.xlsx]
 
 
