@@ -28,8 +28,6 @@ NCAA Fantasy Football App
 
 ## Requirments
 
-# Project Requirements
-
 ### Platform
 - Ability to create an account
 - Login
