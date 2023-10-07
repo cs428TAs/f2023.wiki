@@ -20,7 +20,8 @@ Wouldn't you like to know what song you listened to most last summer? Or what mu
 
 
 ## Status Reports
-[09-30.xlsx](https://github.com/cs428TAs/f2023/files/12775934/09-30.xlsx)
+[09-30.xlsx](https://github.com/cs428TAs/f2023/files/12775934/09-30.xlsx) 
+
 [10-7.xlsx](https://github.com/cs428TAs/f2023/files/12838614/10-7.xlsx)
 
 
