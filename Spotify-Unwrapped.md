@@ -22,6 +22,30 @@ Wouldn't you like to know what song you listened to most last summer? Or what mu
 ## Status Reports
 [09-30.xlsx](https://github.com/cs428TAs/f2023/files/12775934/09-30.xlsx)
 
+## Project Requirements
+### 10/30: Prototype Demo
+* Login screen to get spotify user key
+* Top Artists Page - Short Term Time Range
+    - Simple list for now
+* Top Tracks Page - Short Term Time Range
+    - Simple list for now
+* Table of user profile data (energy, acousticness, bpm, liveness, key, loudness, popularity, speechiness, etc. https://developer.spotify.com/documentation/web-api/reference/get-recommendations)
+
+### 11/27: Work in Progress Demo
+* Time filter feature (short, medium, long)
+* Audio Profile based on artists and tracks
+    - Basic Visualization
+    - Basic computed description on profile based on table of user profile data
+* Album convers/artists images
+    - For top artist and top tracks pages
+
+### 12/11: Final Project Demo
+* Improved UI Design based on user testing
+* Unified theme on all pages
+* Sharing Feature
+    - Ability to compare profiles with friends
+* AI Generated description on profile
+
 
 ### Interested (OLD)
 Mark your interest here!
