@@ -18,6 +18,8 @@ Name | Link
 Status Reports (Different tab for each week) | [Weekly Status Report (Google Sheet)](https://docs.google.com/spreadsheets/d/1fLLJjvVCXAfgEbFGj_um05cQL7R6PFPc2iyUedmEeXY/edit?usp=sharing)
 Org Chart | [Org Chart (Google Drawing)](https://docs.google.com/drawings/d/17J0fY9hjQ98Ct6i8vBcpWYl3ZdDWP_7JFIAbEmi8Pj4/edit?usp=sharing)
 Requirements | [Project Requirements (Google Doc)](https://docs.google.com/document/d/1f7qWtbqtckwV7H3D4E6kiP8TvWPtVOPc4lc80x3pmsE/edit?usp=sharing)
+PERT Chart | [PERT Chart (Google Drawing)](https://docs.google.com/drawings/d/1KJfPxIwp9tecbv5f5C_JtLcTWdIQYo7YiwOwfRnBIO0/edit?usp=sharing)
+GANTT Chart | [GANTT Chart (Google Sheet)](https://docs.google.com/spreadsheets/d/1zX_V29z4jvqwXIa6yz6ktbNXepF4NwRmy_QBe7PeU5U/edit?usp=sharing)
 
 # Team: Titles and Roles
 **Project Manager:** Jacob Bowman
