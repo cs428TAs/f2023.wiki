@@ -33,4 +33,12 @@ I think that this project would be great for students to be able to use in their
 
 [Requirement Docs.pdf](https://github.com/cs428TAs/f2023/files/12825898/Requirement.Docs.pdf)
 
+### Pert Chart
+
+[Pert Chart.pdf](https://github.com/cs428TAs/f2023/files/12874803/Pert.Chart.pdf)
+
+### Gnatt Chart
+
+[Go_Ai_Game_.pdf](https://github.com/cs428TAs/f2023/files/12874805/Go_Ai_Game_.pdf)
+
 
