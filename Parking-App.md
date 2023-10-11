@@ -21,6 +21,7 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 
 ## Charts
 [GANTT](https://docs.google.com/spreadsheets/d/14RaZpTt9ud4qSRANwZcFR53waP9j4Z0stG9cK1oJeIg/edit?usp=sharing)
+
 [PERT](https://lucid.app/lucidchart/7b951dbd-1822-4bc9-b513-b56f19162011/edit?viewport_loc=-90%2C-276%2C3428%2C1570%2C0_0&invitationId=inv_f2b7ec15-30e5-4c14-a041-06a5169b7356)
 
 ## Team Members/Roles:
