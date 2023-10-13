@@ -50,6 +50,11 @@ Wouldn't you like to know what song you listened to most last summer? Or what mu
 * Sharing Feature
     - Ability to compare profiles with friends
 * AI Generated description on profile
+## Pert, Gantt
+### Pert
+[Pert Final.pdf](https://github.com/cs428TAs/f2023/files/12888950/Pert.Final.pdf)
+### Gantt
+![Gantt](https://github.com/cs428TAs/f2023/assets/12434367/24a3824e-ff15-4abb-9e0d-83d05f3d6f0e)
 
 
 ### Interested (OLD)
