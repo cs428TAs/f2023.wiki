@@ -25,6 +25,10 @@ Michael  Wood - Linguistic Researcher
 10/7/23
 [CS428-weekly-status-report-10.7.xlsx](https://github.com/cs428TAs/f2023/files/12839833/CS428-weekly-status-report-10.7.xlsx)
 
+10/14/23
+[CS428-weekly-status-report-10.14.xlsx](https://github.com/cs428TAs/f2023/files/12908679/CS428-weekly-status-report-10.14.xlsx)
+
+
 
 ### Org Chart
 [conlang_org.drawio.pdf](https://github.com/cs428TAs/f2023/files/12774174/conlang_org.drawio.pdf)
