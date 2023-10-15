@@ -65,4 +65,5 @@ NCAA Fantasy Football App
 ![PertChart drawio](https://github.com/cs428TAs/f2023/assets/71367210/a1078af0-6bc5-4962-bf23-33ccb0a11e26)
 
 ### GERT
+This chart shows more a the granular Task details. This is to keep the PERT chart concise
 [https://docs.google.com/spreadsheets/d/11RzEaDDTW6ClxsbXxNh6aboYFj_-lK54a_ulM_ckTIw/edit?usp=sharing](https://docs.google.com/spreadsheets/d/11RzEaDDTW6ClxsbXxNh6aboYFj_-lK54a_ulM_ckTIw/edit?usp=sharing)
