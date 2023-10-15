@@ -59,3 +59,7 @@ NCAA Fantasy Football App
 	- Data encrypting
 - External API
 	- Ability to grab data from a source: for now we will 'mock' this in the project
+
+
+## PERT and GERT Charts
+[https://docs.google.com/spreadsheets/d/11RzEaDDTW6ClxsbXxNh6aboYFj_-lK54a_ulM_ckTIw/edit?usp=sharing](https://docs.google.com/spreadsheets/d/11RzEaDDTW6ClxsbXxNh6aboYFj_-lK54a_ulM_ckTIw/edit?usp=sharing)
