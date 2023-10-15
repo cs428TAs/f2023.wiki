@@ -29,6 +29,10 @@ I think that this project would be great for students to be able to use in their
 
 [Project Report 2.xlsx](https://github.com/cs428TAs/f2023/files/12839511/Project.Report.2.xlsx)
 
+* Week 3
+
+[Copy of Project Report 3.xlsx](https://github.com/cs428TAs/f2023/files/12908528/Copy.of.Project.Report.3.xlsx)
+
 ### Requirements
 
 [Requirement Docs.pdf](https://github.com/cs428TAs/f2023/files/12825898/Requirement.Docs.pdf)
