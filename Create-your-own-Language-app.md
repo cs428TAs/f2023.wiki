@@ -32,6 +32,6 @@ Michael  Wood - Linguistic Researcher
 ### Project Requirements
 [Features.docx](https://github.com/cs428TAs/f2023/files/12839839/Features.docx)
 ### Gantt Chart 
-[simple-gantt-chart_ms.xlsx](https://github.com/cs428TAs/f2023/files/12902747/simple-gantt-chart_ms.xlsx)
+[simple-gantt-chart_ms.xlsx](https://github.com/cs428TAs/f2023/files/12908548/simple-gantt-chart_ms.xlsx)
 
 
