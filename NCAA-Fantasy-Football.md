@@ -62,4 +62,5 @@ NCAA Fantasy Football App
 
 
 ## PERT and GERT Charts
+### GERT
 [https://docs.google.com/spreadsheets/d/11RzEaDDTW6ClxsbXxNh6aboYFj_-lK54a_ulM_ckTIw/edit?usp=sharing](https://docs.google.com/spreadsheets/d/11RzEaDDTW6ClxsbXxNh6aboYFj_-lK54a_ulM_ckTIw/edit?usp=sharing)
