@@ -26,6 +26,8 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 
 [PERT](https://lucid.app/lucidchart/7b951dbd-1822-4bc9-b513-b56f19162011/edit?viewport_loc=-90%2C-276%2C3428%2C1570%2C0_0&invitationId=inv_f2b7ec15-30e5-4c14-a041-06a5169b7356)
 
+[Arch and Design](https://docs.google.com/document/d/1Vl6PZ6jY8Xax3lVSYmmrnsL-fj3cleCSURgOZXsyPYQ/edit?usp=sharing)
+
 ## Team Members/Roles:
 Jordan Mack - Project Manager
 
