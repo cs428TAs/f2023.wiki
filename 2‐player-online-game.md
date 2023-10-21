@@ -19,20 +19,17 @@ A Straightforward web-application where one player can create a lobby and receiv
 - Ryan Lee
 - Yiqi Wang
 
-# [Project Requirements](https://github.com/eagledb14/cs428-2p-game/blob/main/Product%20Requirements.pdf)
-
-# [Org Chart](https://github.com/eagledb14/cs428-2p-game/blob/main/2PG-ORG-CHART.pdf)
-
-# [Architecture and Design Document](https://github.com/eagledb14/cs428-2p-game/blob/main/arch-and-design.pdf)
-
 # Status Reports
 - [9-30-2023](https://github.com/eagledb14/cs428-2p-game/raw/main/Status%20Reports/09-30-2023%20Status%20Report.xlsx)
 - [10-8-2023](https://github.com/eagledb14/cs428-2p-game/raw/main/Status%20Reports/10-07-2023%20Status%20Report.xlsx)
 - [10-16-2023](https://github.com/eagledb14/cs428-2p-game/blob/main/Status%20Reports/10-14-2023%20Status%20Report.xlsx)
 
-# [Gantt Chart](https://github.com/eagledb14/cs428-2p-game/blob/main/Gantt%20Chart.pdf)
-
-# [Pert Chart](https://github.com/eagledb14/cs428-2p-game/blob/main/Pert%20Chart.pdf)
+# Deliverables
+- [Project Requirements](https://github.com/eagledb14/cs428-2p-game/blob/main/Product%20Requirements.pdf)
+- [Org Chart](https://github.com/eagledb14/cs428-2p-game/blob/main/2PG-ORG-CHART.pdf)
+- [Gantt Chart](https://github.com/eagledb14/cs428-2p-game/blob/main/Gantt%20Chart.pdf)
+- [Pert Chart](https://github.com/eagledb14/cs428-2p-game/blob/main/Pert%20Chart.pdf)
+- [Architecture and Design Document](https://github.com/eagledb14/cs428-2p-game/blob/main/arch-and-design.pdf)
 
 # Previous Description
 
