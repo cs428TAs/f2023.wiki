@@ -23,6 +23,8 @@ I think that this project would be great for students to be able to use in their
 
 ### Status Reports
 
+* Week 1
+
 [ProjectReport1 (1).xlsx](https://github.com/cs428TAs/f2023/files/12775955/ProjectReport1.1.xlsx)
 
 * Week 2
@@ -32,6 +34,10 @@ I think that this project would be great for students to be able to use in their
 * Week 3
 
 [Copy of Project Report 3.xlsx](https://github.com/cs428TAs/f2023/files/12908528/Copy.of.Project.Report.3.xlsx)
+
+* Week 4
+
+[Copy of Copy of Project Report 4 (1).xlsx](https://github.com/cs428TAs/f2023/files/13061613/Copy.of.Copy.of.Project.Report.4.1.xlsx)
 
 ### Requirements
 
