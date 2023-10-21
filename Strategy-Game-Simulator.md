@@ -45,4 +45,10 @@ I think that this project would be great for students to be able to use in their
 
 [Go_Ai_Game_.pdf](https://github.com/cs428TAs/f2023/files/12874805/Go_Ai_Game_.pdf)
 
+### Arch and Design
+
+[ArchAndDesign428.pdf](https://github.com/cs428TAs/f2023/files/13061496/ArchAndDesign428.pdf)
+
+
+
 
