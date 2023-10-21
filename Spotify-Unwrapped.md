@@ -57,6 +57,9 @@ Wouldn't you like to know what song you listened to most last summer? Or what mu
 ### Gantt
 ![Gantt](https://github.com/cs428TAs/f2023/assets/12434367/24a3824e-ff15-4abb-9e0d-83d05f3d6f0e)
 
+## Architecture
+[Spotify Unwrapped Architecture.md](https://github.com/cs428TAs/f2023/files/13061970/Spotify.Unwrapped.Architecture.md)
+
 
 ### Interested (OLD)
 Mark your interest here!
