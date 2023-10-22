@@ -40,3 +40,6 @@ Michael  Wood - Linguistic Researcher
 
 ### PERT Chart
 [Pert_chart.pdf](https://github.com/cs428TAs/f2023/files/12908549/Pert_chart.pdf)
+
+##Architecture 
+
