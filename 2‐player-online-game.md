@@ -21,8 +21,9 @@ A Straightforward web-application where one player can create a lobby and receiv
 
 # Status Reports
 - [9-30-2023](https://github.com/eagledb14/cs428-2p-game/raw/main/Status%20Reports/09-30-2023%20Status%20Report.xlsx)
-- [10-8-2023](https://github.com/eagledb14/cs428-2p-game/raw/main/Status%20Reports/10-07-2023%20Status%20Report.xlsx)
-- [10-16-2023](https://github.com/eagledb14/cs428-2p-game/blob/main/Status%20Reports/10-14-2023%20Status%20Report.xlsx)
+- [10-7-2023](https://github.com/eagledb14/cs428-2p-game/raw/main/Status%20Reports/10-07-2023%20Status%20Report.xlsx)
+- [10-14-2023](https://github.com/eagledb14/cs428-2p-game/blob/main/Status%20Reports/10-14-2023%20Status%20Report.xlsx)
+- [10-21-2023](https://github.com/eagledb14/cs428-2p-game/blob/main/Status%20Reports/10-21-2023%20Status%20Report.xlsx)
 
 # Deliverables
 - [Project Requirements](https://github.com/eagledb14/cs428-2p-game/blob/main/Product%20Requirements.pdf)
