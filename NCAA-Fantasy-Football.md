@@ -1,6 +1,7 @@
 # NCAA Fantasy Football
 ## Description
-NCAA Fantasy Football App
+The purpose of the NCAA Fantasy sports application is to provide users with a fantasy sports experience for college sports. Fantasy sports are the gamification of real world sports statistics. Users compete to create “fantasy” teams that play “games” based on the performance of players in the real world. This experience includes elements of creating a team, managing a team, viewing game results, and competing in a “league”. Our mobile app will also include the standard elements of user profiles, settings, and authentication. The ultimate goal of the app is to create the most enjoyable, engaging college fantasy sports experience possible. This will be measured by the number of active users and their engagement with the app. 
+
 
 ## Team Members
 - Walter DeGering: System Architect
