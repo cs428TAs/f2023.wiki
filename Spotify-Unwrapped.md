@@ -62,7 +62,7 @@ Wouldn't you like to know what song you listened to most last summer? Or what mu
 ## Architecture
 [Spotify Unwrapped Architecture.md](https://github.com/cs428TAs/f2023/files/13061970/Spotify.Unwrapped.Architecture.md)
 
-##SQA
+## SQA
 [SQA.pdf](https://github.com/cs428TAs/f2023/files/13172170/SQA.pdf)
 
 
