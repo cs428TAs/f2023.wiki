@@ -31,6 +31,7 @@ A Straightforward web-application where one player can create a lobby and receiv
 - [Gantt Chart](https://github.com/eagledb14/cs428-2p-game/blob/main/Gantt%20Chart.pdf)
 - [Pert Chart](https://github.com/eagledb14/cs428-2p-game/blob/main/Pert%20Chart.pdf)
 - [Architecture and Design Document](https://github.com/eagledb14/cs428-2p-game/blob/main/arch-and-design.pdf)
+- [Test/QA Plan](https://docs.google.com/document/d/1kv-rN95bMUIvcgkTsfJu1JPrHB9Fev_er2LvFrqkoac/edit?usp=sharing)
 
 # Previous Description
 
