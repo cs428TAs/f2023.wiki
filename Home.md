@@ -24,7 +24,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
  1  | [Spotify Unwrapped](https://github.com/cs428TAs/f2023/wiki/Spotify-Unwrapped)| 6
  2  | [[Family Recipes]] | 7
- 3  | [[Parking App]] | 6
+ 3  | [[ParkIt!]] | 6
  4 | [[Strategy Game Simulator]] | 4
  5 | [ConLang Developer App](https://github.com/cs428TAs/f2023/wiki/Create-your-own-Language-app) | 5
  6 | [[2‐player online game]] | 5
