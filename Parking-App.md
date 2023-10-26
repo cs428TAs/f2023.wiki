@@ -20,6 +20,8 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 
 [Status Report 4](https://docs.google.com/spreadsheets/d/1cU4ozluxz7g_kvdYwzUNMxc3rTR_n2lB/edit#gid=1288359954usp=sharing&ouid=106266156591557567619&rtpof=true&sd=true)
 
+[Status Report 5](https://docs.google.com/spreadsheets/d/1cU4ozluxz7g_kvdYwzUNMxc3rTR_n2lB/edit#gid=191956364usp=sharing&ouid=106266156591557567619&rtpof=true&sd=true)
+
 ## Product Requirements Document
 [Click here](https://docs.google.com/document/d/1rPtG0TqD94frzDwYAAdoZx35wsUTBYrPdXqPRtAuvP8/edit?usp=sharing)
 
@@ -29,6 +31,8 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 [PERT](https://lucid.app/lucidchart/7b951dbd-1822-4bc9-b513-b56f19162011/edit?viewport_loc=-90%2C-276%2C3428%2C1570%2C0_0&invitationId=inv_f2b7ec15-30e5-4c14-a041-06a5169b7356)
 
 [Arch and Design](https://docs.google.com/document/d/1Vl6PZ6jY8Xax3lVSYmmrnsL-fj3cleCSURgOZXsyPYQ/edit?usp=sharing)
+
+[Test Plan](https://docs.google.com/document/d/1pCDsi9XlA7fhSZJd1hNbck8WqnYwfaJaPLWSHg4H-VE/edit?usp=sharing)
 
 ## Team Members/Roles:
 Jordan Mack - Project Manager
