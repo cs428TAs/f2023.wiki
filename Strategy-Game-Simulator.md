@@ -39,6 +39,11 @@ I think that this project would be great for students to be able to use in their
 
 [Copy of Copy of Project Report 4 (1).xlsx](https://github.com/cs428TAs/f2023/files/13061613/Copy.of.Copy.of.Project.Report.4.1.xlsx)
 
+* Week 5
+
+[Project Report 5.xlsx](https://github.com/cs428TAs/f2023/files/13196625/Project.Report.5.xlsx)
+
+
 ### Requirements
 
 [Requirement Docs.pdf](https://github.com/cs428TAs/f2023/files/12825898/Requirement.Docs.pdf)
@@ -55,6 +60,7 @@ I think that this project would be great for students to be able to use in their
 
 [ArchAndDesign428.pdf](https://github.com/cs428TAs/f2023/files/13061496/ArchAndDesign428.pdf)
 
+### Test Plan Document
 
-
+[Testing Plan Go Game.pdf](https://github.com/cs428TAs/f2023/files/13196626/Testing.Plan.Go.Game.pdf)
 
