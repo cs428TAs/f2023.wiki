@@ -21,6 +21,7 @@ Requirements | [Project Requirements (Google Doc)](https://docs.google.com/docum
 PERT Chart | [PERT Chart (Google Drawing)](https://docs.google.com/drawings/d/1KJfPxIwp9tecbv5f5C_JtLcTWdIQYo7YiwOwfRnBIO0/edit?usp=sharing)
 GANTT Chart | [GANTT Chart (Google Sheet)](https://docs.google.com/spreadsheets/d/1zX_V29z4jvqwXIa6yz6ktbNXepF4NwRmy_QBe7PeU5U/edit?usp=sharing)
 Architecture and Design | [Architecture and Design Document (Google Doc)](https://docs.google.com/document/d/1fOO_oVIUCVRglM_B9WtRayndzukFwM-1oZaw4ESIaPI/edit?usp=sharing)
+Test/SQA | [Test/SQA Plan (Google Doc)](https://docs.google.com/document/d/1nFvEV4vPe_Ezq7AKQCRNQZJsRO43F7PUN2GqSnyF0TY/edit?usp=sharing)
 
 # Team: Titles and Roles
 **Project Manager:** Jacob Bowman
