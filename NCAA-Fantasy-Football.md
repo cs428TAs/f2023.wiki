@@ -72,4 +72,9 @@ This chart shows more of the granular Task details. This is to keep the PERT cha
 ## Architecture and Design Document
 This document contains our design chart, and well as relevant information on the cost, reliability, performance, scalability, and lifespan of our tech stack:
 
+## Test plan
+[This document outlines the overall test plan for the application]
+(https://docs.google.com/document/d/1qS4Pr2my6u85RyCUq0qKSGzNlG_NroPSO41EdG4TO_s/edit?usp=sharing)
+ 
+
 https://docs.google.com/document/d/1FTbxChFvgzl2hSmONHKNRsbh1YJfjFMQK42bUsVJI7o/edit?usp=sharing
