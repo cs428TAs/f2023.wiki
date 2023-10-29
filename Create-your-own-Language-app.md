@@ -31,6 +31,8 @@ Michael  Wood - Linguistic Researcher
 10/21/23
 [CS428-weekly-status-report-10.21.xlsx](https://github.com/cs428TAs/f2023/files/13062445/CS428-weekly-status-report-10.21.xlsx)
 
+10/28/2023 
+[CS428-weekly-status-report-10.28.xlsx](https://github.com/cs428TAs/f2023/files/13197289/CS428-weekly-status-report-10.28.xlsx)
 
 
 ### Org Chart
@@ -43,6 +45,9 @@ Michael  Wood - Linguistic Researcher
 
 ### PERT Chart
 [Pert_chart.pdf](https://github.com/cs428TAs/f2023/files/12908549/Pert_chart.pdf)
+
+## Test Plan 
+[Test_SQA.docx](https://github.com/cs428TAs/f2023/files/13197288/Test_SQA.docx)
 
 ### Architecture
 Our current design is reliable to the best of our abilities, and we have extensively discussed different layout ideas before coming upon what we have planned out in the following two charts. Performance-wise, this should be an efficient and quick application which performs the task in a reasonable amount of time, using a reliable database setup that allows for quick additions, deletions and lookups of new words and grammar, as well as lookups in the glossary built into the app. For functionality, our architecture implements all the essential features that we want for this project but is flexible enough for us to add onto the project with newer features if we have time or find that these features improve user experience. As for competitiveness, our app will be able to provide an easy way to develop a language for a beginner that has no experience in this field. It is a niche interest with little out on the market that seems to offer what our app offers. For compatibility, we are making the app compatible with known database systems that are available already. Its lifespan is good, as you can use the app for as long as you need to create and modify your language and can return to it however many times that you want. For deployment, we are ensuring that we plan enough features to show the capabilities of our application but not so many as to allow for it to be finished in our planned for time window. Support-wise, our app allows for future features to be added onto it and its cost-factor allows for it to be developed in a reasonable time to make our deadlines.
