@@ -48,7 +48,7 @@ Wouldn't you like to know what song you listened to most last summer? Or what mu
 * Audio Profile based on artists and tracks
     - Basic Visualization
     - Basic computed description on profile based on table of user profile data
-* Album convers/artists images
+* Album covers/artists images
     - For top artist and top tracks pages
 
 ### 12/11: Final Project Demo
