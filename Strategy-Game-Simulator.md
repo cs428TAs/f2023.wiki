@@ -43,6 +43,10 @@ I think that this project would be great for students to be able to use in their
 
 [Project Report 5 (1).xlsx](https://github.com/cs428TAs/f2023/files/13196982/Project.Report.5.1.xlsx)
 
+* Week 6
+
+[Project Report 6.xlsx](https://github.com/cs428TAs/f2023/files/13258398/Project.Report.6.xlsx)
+
 ### Requirements
 
 [Requirement Docs.pdf](https://github.com/cs428TAs/f2023/files/12825898/Requirement.Docs.pdf)
