@@ -51,6 +51,10 @@ I think that this project would be great for students to be able to use in their
 
 [Project Report 7.xlsx](https://github.com/cs428TAs/f2023/files/13326935/Project.Report.7.xlsx)
 
+* Week 8
+
+[Project Report 8.xlsx](https://github.com/cs428TAs/f2023/files/13402545/Project.Report.8.xlsx)
+
 ### Requirements
 
 [Requirement Docs.pdf](https://github.com/cs428TAs/f2023/files/12825898/Requirement.Docs.pdf)
