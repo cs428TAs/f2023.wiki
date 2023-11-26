@@ -28,7 +28,7 @@ Imagine going to a busy city, concert, beach, firework show, etc. and there is j
 
 [Status Report 8](https://docs.google.com/spreadsheets/d/1cU4ozluxz7g_kvdYwzUNMxc3rTR_n2lB/edit#gid=1579226374usp=sharing&ouid=106266156591557567619&rtpof=true&sd=true)
 
-[Status Report 9](https://docs.google.com/spreadsheets/d/1cU4ozluxz7g_kvdYwzUNMxc3rTR_n2lB/edit?usp=sharing&ouid=102289364354240700311&rtpof=true&sd=true)
+[Status Report 9](https://docs.google.com/spreadsheets/d/1cU4ozluxz7g_kvdYwzUNMxc3rTR_n2lB/edit#gid=257748767)
 
 ## Documents
 [Product Requirements](https://docs.google.com/document/d/1rPtG0TqD94frzDwYAAdoZx35wsUTBYrPdXqPRtAuvP8/edit?usp=sharing)
