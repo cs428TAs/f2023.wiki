@@ -25,6 +25,8 @@ The purpose of the NCAA Fantasy sports application is to provide users with a fa
 | 7   | 11/11 | https://docs.google.com/spreadsheets/d/1zGIYIoEGEnMotqJK3HquI7dx2AolKxwYR2fB2_3xEyE/edit?usp=sharing |
 | 8   | 11/18 | https://docs.google.com/spreadsheets/d/1X-zbpguqU94SBNC13YQQsozieeK667LPAVH6OoVvang/edit?usp=sharing |
 | 9   | 11/25 | https://docs.google.com/spreadsheets/d/1rmNIyCxsHxqXJRQyCvbLvitY4J9gjjUkQRhgofcgNlo/edit?usp=sharing |
+| 10  | 12/09 | https://docs.google.com/spreadsheets/d/1o5Lxy8cNqxRkrpYnEz3VD7AfVAbJwm-2K4RD16-c4wI/edit?usp=sharing |
+
 
 
 ## Requirments
