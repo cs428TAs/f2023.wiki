@@ -39,6 +39,9 @@ A Straightforward web-application where one player can create a lobby and receiv
 - [Architecture and Design Document](https://github.com/eagledb14/cs428-2p-game/blob/main/arch-and-design.pdf)
 - [Test/QA Plan](https://docs.google.com/document/d/1kv-rN95bMUIvcgkTsfJu1JPrHB9Fev_er2LvFrqkoac/edit?usp=sharing)
 
+# Others
+- [User Feedbacks](https://github.com/eagledb14/cs428-2p-game/tree/main/User%20feedback)
+
 # Previous Description
 
 Pretty straightforward; an application that allows two users to play games together. A person can create a game, and their friend can join as the opposing player using a link or code provided when the game starts. Players alternate submitting their moves until someone wins. 
